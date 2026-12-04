@@ -16,3 +16,6 @@ jmeter/backups/
 Thumbs.db
 .vscode/
 EOF
+# Log Files
+JMeter-Logs/
+*.log 
