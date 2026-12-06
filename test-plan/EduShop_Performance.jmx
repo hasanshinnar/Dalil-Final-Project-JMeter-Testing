@@ -1188,7 +1188,7 @@
             <hashTree/>
           </hashTree>
         </hashTree>
-        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Admin authenticated steps" enabled="true"/>
+        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Admin authenticated steps"/>
         <hashTree>
           <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="Admin Authorization">
             <collectionProp name="HeaderManager.headers">
@@ -1334,7 +1334,7 @@
         </elementProp>
       </ThreadGroup>
       <hashTree>
-        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Oversell Login" enabled="true">
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Oversell Login">
           <stringProp name="HTTPSampler.path">/api/auth/login</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
@@ -1388,7 +1388,7 @@
           </JSONPostProcessor>
           <hashTree/>
         </hashTree>
-        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Oversell authenticated steps" enabled="true"/>
+        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="Oversell authenticated steps"/>
         <hashTree>
           <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="Oversell Authorization" enabled="true">
             <collectionProp name="HeaderManager.headers">
@@ -1399,7 +1399,7 @@
             </collectionProp>
           </HeaderManager>
           <hashTree/>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Oversell Add Low-Stock Product To Cart" enabled="true">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Oversell Add Low-Stock Product To Cart">
             <stringProp name="HTTPSampler.path">/api/cart/items</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">POST</stringProp>
@@ -1438,7 +1438,7 @@
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Oversell Place Order" enabled="true">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Oversell Place Order">
             <stringProp name="HTTPSampler.path">/api/order</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">POST</stringProp>
@@ -1546,7 +1546,7 @@
             <connectTime>true</connectTime>
           </value>
         </objProp>
-        <stringProp name="filename">C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-QA\Report\Logs\EduShop_Performance.csv</stringProp>
+        <stringProp name="filename">C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-QA\Report\Logs\EduShop_Performance2.csv</stringProp>
       </ResultCollector>
       <hashTree/>
     </hashTree>
