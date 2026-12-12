@@ -18,4 +18,108 @@ Thumbs.db
 EOF
 # Log Files
 JMeter-Logs/
+Logs/
 *.log 
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+!*.code-workspace
+
+# Built Visual Studio Code Extensions
+*.vsix 
+
+# Directory trees to ignore
+/backups/
+/build/
+/buildSrc/build/
+/buildSrc/subprojects/*/build/
+/buildSrc/subprojects/*/bin/
+/buildSrc/subprojects/*/out/
+/src/build/
+/src/bin/
+/src/out/
+/src/*/build/
+/src/*/bin/
+/src/*/out/
+/src/protocol/*/build/
+/src/protocol/*/bin/
+/src/protocol/*/out/
+/dist/
+/docs/
+/local/
+# We no longer use printable_docs folder, however, keep it here so everybody else do not acidentally commit it
+/printable_docs/
+/reports/
+/site/
+/target/
+
+!/bin/report-template/**/dist
+/bin/temp/
+/bin/testfiles/testReport*
+
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# burrunan/gradle-cache-action creates this folder, so ignore it until the folder moved to another location
+/.cache-proxy
+
+# macOS
+.DS_Store
+
+# specific files to ignore
+*.log
+.ant-targets-build.xml
+.checkstyle
+.classpath
+.externalToolBuilders
+.fbwarnings
+.fbprefs
+.pmd
+.project
+.settings
+
+# bin/ folder is used to launch JMeter, so we ignore certain files there
+/bin/ApacheJMeter.jar
+# Below are the results of "batch test" execution
+/bin/*.csv
+/bin/*.jmx
+/bin/*.jtl
+/bin/*.xml
+# We need log4j2.xml and tika-config.xml even though we want to exclude xml created by batch tests
+!/bin/log4j2.xml
+!/bin/tika-config.xml
+
+build-local.properties
+jmeter-fb.*
+
+# ignore generated keystore and certs
+/bin/proxyserver.jks
+/bin/ApacheJMeterTemporaryRootCA.crt
+/bin/ApacheJMeterTemporaryRootCA.usr
+
+# ignore jar's in lib/
+/lib/**/*.jar
+
+# ignore default report output directory
+/bin/report-output
+/output/
+
+# IDEA
+/out/
+.idea/*
+!/.idea/icon.png
+*.iml
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+node_modules
+hs_err_pid*
+# other jvm related files
+.attach_*
+
+# npm/node dependencies and generated web assets
+/xdocs/node_modules/
