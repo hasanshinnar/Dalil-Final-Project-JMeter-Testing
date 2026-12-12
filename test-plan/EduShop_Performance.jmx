@@ -149,7 +149,7 @@
           <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="Customers CSV">
             <stringProp name="delimiter">,</stringProp>
             <stringProp name="fileEncoding">UTF-8</stringProp>
-            <stringProp name="filename">C:/Users/PC/Documents/Dalil/FinalProject/Dalil-Final-Project-QA/Data/customers.csv</stringProp>
+            <stringProp name="filename">C:/Users/PC/Documents/Dalil/FinalProject/Dalil-Final-Project-JMeter-Testing/Data/customers.csv</stringProp>
             <boolProp name="ignoreFirstLine">true</boolProp>
             <boolProp name="quotedData">false</boolProp>
             <boolProp name="recycle">false</boolProp>
@@ -692,7 +692,7 @@
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="Keywords CSV" enabled="true">
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
-          <stringProp name="filename">C:/Users/PC/Documents/Dalil/FinalProject/Dalil-Final-Project-QA/Data/keywords.csv</stringProp>
+          <stringProp name="filename">C:/Users/PC/Documents/Dalil/FinalProject/Dalil-Final-Project-JMeter-Testing/Data/keywords.csv</stringProp>
           <boolProp name="ignoreFirstLine">true</boolProp>
           <boolProp name="quotedData">false</boolProp>
           <boolProp name="recycle">true</boolProp>
@@ -725,7 +725,7 @@
           <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="Customers CSV (Shopper)">
             <stringProp name="delimiter">,</stringProp>
             <stringProp name="fileEncoding">UTF-8</stringProp>
-            <stringProp name="filename">C:/Users/PC/Documents/Dalil/FinalProject/Dalil-Final-Project-QA/Data/customers.csv</stringProp>
+            <stringProp name="filename">C:/Users/PC/Documents/Dalil/FinalProject/Dalil-Final-Project-JMeter-Testing/Data/customers.csv</stringProp>
             <boolProp name="ignoreFirstLine">true</boolProp>
             <boolProp name="quotedData">false</boolProp>
             <boolProp name="recycle">false</boolProp>
@@ -1546,7 +1546,7 @@
             <connectTime>true</connectTime>
           </value>
         </objProp>
-        <stringProp name="filename">C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-QA\Report\Logs\EduShop_Performance2.csv</stringProp>
+        <stringProp name="filename">C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-JMeter-Testing\Report\Logs\EduShop_Performance2.csv</stringProp>
       </ResultCollector>
       <hashTree/>
     </hashTree>
